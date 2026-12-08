@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "work-delta/workdelta",
-  "updatedAt": "2026-12-06T22:46:35.583Z",
+  "updatedAt": "2026-12-08T04:59:51.712Z",
   "releaseCount": 4,
   "totals": {
     "installerDownloads": 9,
@@ -323,6 +323,11 @@
     },
     {
       "date": "2026-12-07",
+      "installerDownloads": 9,
+      "packageDownloads": 11
+    },
+    {
+      "date": "2026-12-08",
       "installerDownloads": 9,
       "packageDownloads": 11
     }
