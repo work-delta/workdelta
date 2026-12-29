@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "repository": "work-delta/workdelta",
-  "updatedAt": "2026-12-27T20:38:51.122Z",
+  "updatedAt": "2026-12-29T00:37:02.414Z",
   "releaseCount": 4,
   "totals": {
     "installerDownloads": 9,
-    "portableDownloads": 2,
-    "packageDownloads": 11
+    "portableDownloads": 3,
+    "packageDownloads": 12
   },
   "latestRelease": {
     "tagName": "v0.2.2",
     "publishedAt": "2026-10-17T03:56:20Z",
     "installerDownloads": 3,
-    "portableDownloads": 0,
-    "packageDownloads": 3
+    "portableDownloads": 1,
+    "packageDownloads": 4
   },
   "history": [
     {
@@ -430,6 +430,11 @@
       "date": "2026-12-28",
       "installerDownloads": 9,
       "packageDownloads": 11
+    },
+    {
+      "date": "2026-12-29",
+      "installerDownloads": 9,
+      "packageDownloads": 12
     }
   ]
 }
